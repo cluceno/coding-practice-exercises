@@ -27,3 +27,13 @@ console.log(r2.area());       // 6
 
 // the key point — both instances SHARE the same method function:
 console.log(r.area === r2.area);   // true  (same function, not per-instance copies)
+
+/* 
+
+Key Learning Points: 
+
+1. Declare methods on the prototype when they will be shared by every instance so that it is more memory efficient. 
+
+Overall impression: Good rep for learning about prototypes. 
+
+*/ 
